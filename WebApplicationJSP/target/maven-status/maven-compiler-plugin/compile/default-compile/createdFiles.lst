@@ -1,0 +1,5 @@
+org\itson\webapplicationjsp\resources\JakartaEE10Resource.class
+models\Usuario.class
+Servlets\UsuarioServlet.class
+org\itson\webapplicationjsp\JakartaRestConfiguration.class
+Servlets\HolaServlet.class
